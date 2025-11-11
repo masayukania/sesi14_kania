@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2218","2️⃣ Klik ""App"" lalu pastikan tab ""Alert Dialogs"" tersedia","","Tue Nov 11 14:49:23 WIB 2025","passed","Tue Nov 11 14:49:25 WIB 2025","","Sesi 14 - Tugas Appium Automation Kania","",""
+"","1138","5️⃣ Pastikan kembali tombol ""Text Entry dialog"" muncul setelah klik OK","","Tue Nov 11 14:49:32 WIB 2025","passed","Tue Nov 11 14:49:34 WIB 2025","","Sesi 14 - Tugas Appium Automation Kania","",""
+"","5358","4️⃣ Klik ""Text Entry dialog"", isi field Name & Password, lalu klik OK","","Tue Nov 11 14:49:27 WIB 2025","passed","Tue Nov 11 14:49:32 WIB 2025","","Sesi 14 - Tugas Appium Automation Kania","",""
+"","2253","3️⃣ Klik ""Alert Dialogs"" lalu pastikan tab ""Text Entry dialog"" tersedia","","Tue Nov 11 14:49:25 WIB 2025","passed","Tue Nov 11 14:49:27 WIB 2025","","Sesi 14 - Tugas Appium Automation Kania","",""
+"","2126","1️⃣ Aplikasi berhasil terbuka dan tab ""App"" tersedia","","Tue Nov 11 14:49:21 WIB 2025","passed","Tue Nov 11 14:49:23 WIB 2025","","Sesi 14 - Tugas Appium Automation Kania","",""
